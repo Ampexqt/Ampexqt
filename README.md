@@ -3,7 +3,7 @@
 # Jhon Harold Rueda
 
 <p align="center">
-  <b>Full Stack Web Developer</b> &nbsp;·&nbsp; Building Modern, High-Performance Web Applications
+  <b>AI-assisted Full-Stack Developer</b> &nbsp;·&nbsp; Building Modern, High-Performance Web Applications
 </p>
 
 <p align="center">
