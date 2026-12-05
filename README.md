@@ -19,7 +19,7 @@
 <br/>
 
 <a href="https://haroldqt.vercel.app/" target="_blank">
-  <img src="./gif/ninja-coding-giphy.gif" width="680" alt="Coding Showcase" style="border-radius: 8px; max-width: 100%;"/>
+  <img src="./gif/Jeff-coding-quality.gif" width="680" alt="Coding Showcase" style="border-radius: 8px; max-width: 100%;"/>
 </a>
 
 <br/><br/>
